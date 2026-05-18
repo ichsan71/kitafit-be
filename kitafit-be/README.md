@@ -187,7 +187,7 @@ Authorization: Bearer {token}
 | Param      | Type    | Deskripsi                        |
 | ---------- | ------- | -------------------------------- |
 | `search`   | string  | Cari berdasarkan judul           |
-| `category` | integer | Filter berdasarkan category ID   |
+| `category` | string  | Filter berdasarkan category slug |
 | `per_page` | integer | Jumlah per halaman (default: 15) |
 
 **Response (200):**
